@@ -195,14 +195,6 @@ Online store with cart, order management and **real-time updates**.
 
 <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=vishnuvardhan2005-m&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" />
 
-<br/>
-
-<img alt="Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuvardhan2005-m&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="95%" />
-
-<br/>
-
-<img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=vishnuvardhan2005-m&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
-
 </div>
 
 ---
