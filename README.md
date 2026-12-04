@@ -188,12 +188,20 @@ Online store with cart, order management and **real-time updates**.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vishnuvardhan2005-m&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnuvardhan2005-m&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=vishnuvardhan2005-m&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+<img height="180" alt="Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vishnuvardhan2005-m&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<img src="https://streak-stats.demolab.com?user=vishnuvardhan2005-m&theme=tokyonight&hide_border=true" />
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuvardhan2005-m&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=vishnuvardhan2005-m&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+
+<br/>
+
+<img alt="Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuvardhan2005-m&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="95%" />
+
+<br/>
+
+<img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=vishnuvardhan2005-m&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
 
 </div>
 
