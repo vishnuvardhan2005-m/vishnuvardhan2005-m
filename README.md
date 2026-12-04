@@ -1,137 +1,222 @@
-<h1 align="center">Hi, I'm Vishnu Vardhan. 👋</h1>
+<div align="center">
 
-<h3 align="center">MERN Stack Developer | Full Stack Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Musunuru%20Vishnu%20Vardhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Engineer%20%7C%20MERN%20%7C%20AI-Powered%20Products&descAlignY=58&descSize=16" width="100%" />
 
-<p align="center">
-  Building scalable, user-centric, production-ready web applications with React, Node.js & MongoDB.
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+production-grade+web+platforms;Shipping+LLM-powered+features+with+OpenAI+%26+Gemini;React+%7C+TypeScript+%7C+Node.js+%7C+MongoDB;2nd+Place+among+120+teams+at+Hyper+Web+Hackathon" alt="Typing SVG" />
+</a>
 
-<p align="center">
-  <a href="https://vishnu-portfolio-lovat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/vishnu-vardhan-musunuru/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:musunuruvishnuv@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<br/>
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://vishnu-portfolio-lovat.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-musunuru/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishnuvardhan2005-m)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:musunuruvishnuv@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open%20to-Full--Time%20Roles-22c55e?style=for-the-badge)](mailto:musunuruvishnuv@gmail.com)
 
-## 👨‍💻 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=vishnuvardhan2005-m&label=Profile%20Views&color=0e75b6&style=flat-square)
 
-- 🎓 B.Tech in Computer Science & Engineering (2023 – 2027) at **NRI Institute of Technology, Vijayawada** — CGPA **8.43**
-- 💼 Web Developer Intern at **Robomonk Technologies** (Remote)
-- 🔧 Experienced in RESTful APIs, authentication, Redux state management, and responsive UI development
-- 🚀 Deploying apps on **Vercel** and **Netlify**
-- 🧠 Passionate about clean code, problem-solving, and building real-world products
-- 📍 Andhra Pradesh, India
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👋 About Me
 
-**Frontend**
+I'm a **full-stack engineer** who builds production-grade web platforms and **AI-powered products** with **React, TypeScript, Node.js and MongoDB**. I care about clean architecture, secure authentication, and features that move real business metrics.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+```ts
+const vishnu = {
+  role: "Full Stack Developer (MERN) · Web Developer Intern @ Robomonk Technologies",
+  location: "Andhra Pradesh, India 🇮🇳",
+  education: "B.Tech CSE @ NRI Institute of Technology · CGPA 8.43",
+  currentFocus: ["LMS platform", "LLM integration", "RAG", "AI agents with tool calling"],
+  achievements: ["🥈 2nd place · Hyper Web Hackathon (120 teams)", "🥇 1st place · College Technical Quiz"],
+  lookingFor: "Full-time SDE / Full Stack / AI Engineer roles",
+};
+```
 
-**Backend & Database**
+---
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+## ⚡ Impact at a Glance
 
-**Languages, AI & Automation**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+| 🏢 Production LMS | 🎓 Bulk Certificates | 🤖 AI Chatbot | 🏆 Hackathon |
+|:---:|:---:|:---:|:---:|
+| React · TS · Redux · Node · MongoDB | Hundreds of certificates in a single run | OpenAI-powered platform assistant | Runner-up of 120 teams |
 
-**Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000?style=flat-square&logo=cursor&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+</div>
 
 ---
 
 ## 💼 Experience
 
-### Web Developer Intern — Robomonk Technologies
-*March 2026 – Present · Remote*
+<details open>
+<summary><b>🚀 Web Developer Intern — Robomonk Technologies</b> &nbsp;·&nbsp; <i>Mar 2026 – Present (Remote)</i></summary>
+<br/>
 
-- Built and maintained an **LMS platform** using React.js, Vite, Node.js, Express.js, and MongoDB, improving average page load performance by ~40%.
-- Developed a **student learning dashboard** with progress tracking, learning streaks, badges, and activity monitoring, contributing to a 35% increase in student engagement.
-- Built a **CMS and admin dashboard** managing 25+ courses, quizzes, learning paths, users, and content, reducing manual content management effort by ~60%.
-- Implemented **Firebase authentication, JWT authorization, protected routes, and role-based access control** with RESTful APIs.
-- Delivered 3+ end-to-end features independently, from UI to backend, testing, and deployment within sprint deadlines.
+- 🎓 **Learning Management System:** Engineered core features of a production LMS using **React.js, TypeScript, Redux, Node.js, Express.js, MongoDB**, building student learning workflows and admin tools that streamline course and user management.
+- 📜 **Bulk Certificate Engine:** Architected a portal with **HTML Canvas** and reusable templates so HR teams can design, customize and generate certificates for **hundreds of students in a single run**.
+- 🌐 **Company Website:** Owned it end to end, shipping continuous UI improvements and features as business requirements changed.
+- 🔐 **Security:** Implemented **Firebase Authentication, JWT authorization and role-based access control** across protected routes and APIs.
+- 🤖 **AI Chatbot:** Built and integrated a chatbot with the **OpenAI API** for conversational access to platform information.
+
+</details>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend**<br/>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend & Database**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Languages**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**AI & Agentic AI**<br/>
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0ea5e9?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents_%26_Tool_Calling-f97316?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-10b981?style=for-the-badge)
+
+**Tools**<br/>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍽️ Smart Canteen – AI Demand Forecasting System
-Full-stack platform that predicts meal demand using historical sales, weather, events, and foot traffic via the **Google Gemini API**. Includes REST APIs, MongoDB aggregation pipelines, and analytics dashboards.
+> 👇 Click any project to expand details.
+
+<details>
+<summary><b>🍽️ Smart Canteen — AI Demand Forecasting System</b></summary>
+<br/>
+
+Full-stack platform that predicts meal demand so canteens can cut food waste and plan better.
+
+- Integrated the **Google Gemini API** to generate demand predictions from historical sales, weather, events and foot traffic.
+- Built **REST APIs, MongoDB schemas and aggregation pipelines**, plus analytics dashboards for prediction tracking and performance analysis.
 
 **Tech:** `Next.js` `TypeScript` `Node.js` `Express.js` `MongoDB` `Gemini API` `Recharts`
-🔗 [GitHub Repo](YOUR_SMART_CANTEEN_REPO_URL)
 
-### 🛍️ Style-Cart – E-Commerce Website
-Full-stack e-commerce app with separate user and admin modules, secure authentication, CRUD operations, and role-based access control.
+[![Repo](https://img.shields.io/badge/View_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/vishnuvardhan2005-m/SMART_CANTEEN_REPO)
+
+</details>
+
+<details>
+<summary><b>🛍️ Style-Cart — E-Commerce Website</b></summary>
+<br/>
+
+Full-stack e-commerce application with separate **user and admin modules**.
+
+- Secure authentication, full **CRUD operations** and **role-based access control**.
 
 **Tech:** `React.js` `Redux` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
-🔗 [GitHub Repo](YOUR_STYLE_CART_REPO_URL)
 
-### 🍬 SweetHaven – Online Store
-Online store with cart, order management, and real-time updates.
+[![Repo](https://img.shields.io/badge/View_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/vishnuvardhan2005-m/STYLE_CART_REPO)
+
+</details>
+
+<details>
+<summary><b>🍬 SweetHaven — Online Store</b></summary>
+<br/>
+
+Online store with cart, order management and **real-time updates**.
 
 **Tech:** `React.js` `Tailwind CSS` `Node.js` `Express.js` `Firebase` `Firestore`
-🔗 [GitHub Repo](YOUR_SWEETHAVEN_REPO_URL)
+
+[![Repo](https://img.shields.io/badge/View_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/vishnuvardhan2005-m/SWEETHAVEN_REPO)
+
+</details>
 
 ---
 
-## 🏆 Achievements
+## 🧠 What I Bring to a Team
 
-- 🥈 **2nd Prize** — Hyper Web Hackathon (full-stack project hackathon), among 120 teams
-- 🥇 **1st Prize** — College-level Technical Quiz
+<details>
+<summary><b>🧩 Click to see my engineering approach</b></summary>
+<br/>
 
----
-
-## 📜 Certifications
-
-| Certification | Issued By |
+| Area | How I work |
 |---|---|
-| React.js | Simplilearn |
-| Git | Let's Upgrade |
-| Python | Udemy |
+| **Architecture** | Reusable components, clean REST APIs, well-structured schemas |
+| **Security** | JWT, Firebase Auth, RBAC on routes and APIs |
+| **AI Integration** | LLM APIs, prompt engineering, RAG, agents with tool calling |
+| **Ownership** | End-to-end delivery, from requirement to production |
+| **Collaboration** | Git workflow, Postman-tested APIs, fast iteration on feedback |
+
+</details>
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Achievements & Certifications
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishnuvardhan2005-m&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnuvardhan2005-m&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
-</p>
+- 🥈 **2nd Prize** — Hyper Web Hackathon (full-stack), among **120 teams**
+- 🥇 **1st Prize** — College-level Technical Quiz
+- 📘 **React.js** — Simplilearn
+- 🌿 **Git** — Let's Upgrade
+- 🐍 **Python** — Udemy
 
 ---
 
-## 📫 Let's Connect
+## 📊 GitHub Analytics
 
-- 📧 Email: [musunuruvishnuv@gmail.com](mailto:musunuruvishnuv@gmail.com)
-- 📱 Phone: +91 8309389233
-- 💬 Open to internships, full-time roles, and freelance collaborations
+<div align="center">
 
-<p align="center">⭐ Thanks for visiting my profile! ⭐</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vishnuvardhan2005-m&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnuvardhan2005-m&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=vishnuvardhan2005-m&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuvardhan2005-m&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+
+</div>
+
+---
+
+## 🎓 Education
+
+**B.Tech in Computer Science & Engineering** · NRI Institute of Technology, Vijayawada · 2023 – 2027 · **CGPA 8.43**
+
+---
+
+## 📬 Let's Connect
+
+<div align="center">
+
+I'm actively looking for **full-time Full Stack / SDE / AI Engineer** opportunities. If you're building something ambitious, let's talk.
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-vishnu--portfolio--lovat.vercel.app-0ea5e9?style=for-the-badge)](https://vishnu-portfolio-lovat.vercel.app/)
+[![Email](https://img.shields.io/badge/📧_Email-musunuruvishnuv@gmail.com-EA4335?style=for-the-badge)](mailto:musunuruvishnuv@gmail.com)
+[![Phone](https://img.shields.io/badge/📱_Phone-+91_8309389233-22c55e?style=for-the-badge)](tel:+918309389233)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+
+</div>
