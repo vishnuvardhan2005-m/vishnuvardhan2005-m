@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+production-grade+web+platforms;Shipping+LLM-powered+features+with+OpenAI+%26+Gemini;React+%7C+TypeScript+%7C+Node.js+%7C+MongoDB;2nd+Place+among+120+teams+at+Hyper+Web+Hackathon" alt="Typing SVG" />
 </a>
-
+.
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://vishnu-portfolio-lovat.vercel.app/)
